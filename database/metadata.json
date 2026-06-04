@@ -1,0 +1,61 @@
+{
+    "0": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg"
+    },
+    "1": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "2": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "3": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "4": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "5": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "6": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "7": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "8": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "9": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "10": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    },
+    "11": {
+        "name": "Duy",
+        "image_path": "images/register/duy.jpg",
+        "crop_face": "database/faces\\Duy.jpg"
+    }
+}
